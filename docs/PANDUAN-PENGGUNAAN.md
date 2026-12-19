@@ -4,7 +4,7 @@ Dokumen ini ditujukan bagi peserta yang ingin menyusun dokumentasi kode sumber s
 
 ## Cara menggunakan
 
-1. Buka repository `submission-template` milik organisasi `axis-competition` setelah tersedia.
+1. Buka repository `submission-template` milik organisasi `axis-competition`.
 2. Jika tersedia tombol **Use this template**, buat repository pada akun atau organisasi milik tim.
 3. Ganti semua penanda `[ ... ]` di `README.md` dengan informasi proyek yang sebenarnya.
 4. Unggah kode sumber asli dan dokumen teknis yang diperlukan, tanpa rahasia atau data sensitif.
@@ -20,7 +20,7 @@ Dokumen ini ditujukan bagi peserta yang ingin menyusun dokumentasi kode sumber s
 - Aplikasi harus online untuk penjurian, responsif, interaktif, dan menyediakan alur utama yang dapat dicoba.
 - Dokumen ringkasan karya: **PDF 3 sampai 5 halaman**.
 - Video demonstrasi: **maksimal 3 menit**.
-- Batas pengumpulan karya: **9 Desember 2026 pukul 23.59 WIB**.
+- Batas pengumpulan karya: **25 Desember 2026 pukul 23.59 WIB** *(diperpanjang)*.
 - Tautan pengumpulan resmi: https://forms.gle/z6LmuzqaYRqVUZaNA
 
 ## Keamanan dan kerahasiaan

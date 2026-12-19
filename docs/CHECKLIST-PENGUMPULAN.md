@@ -13,6 +13,6 @@
 - [ ] Video demonstrasi berdurasi maksimal 3 menit.
 - [ ] Kredensial akun demo disampaikan secara privat apabila diperlukan.
 - [ ] Semua tautan telah diuji dalam mode tanpa login atau dengan akses juri yang disetujui.
-- [ ] Seluruh karya dikirim sebelum 9 Desember 2026 pukul 23.59 WIB.
+- [ ] Seluruh karya dikirim sebelum 25 Desember 2026 pukul 23.59 WIB.
 
 Formulir pengumpulan: https://forms.gle/z6LmuzqaYRqVUZaNA
